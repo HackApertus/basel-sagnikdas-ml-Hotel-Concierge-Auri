@@ -3,6 +3,8 @@
 React, TypeScript, Vite, Tailwind CSS and Framer Motion, with an animated 3D human
 avatar and a warm female voice. Voice architecture:
 
+<img width="1122" height="1402" alt="Voice-First Hotel Concierge Architecture (1)" src="https://github.com/user-attachments/assets/0435eb27-3af4-451e-b70d-67c07dce3269" />
+
 **Microphone → ElevenLabs Scribe Realtime STT → Apertus 1.5 on Keera → ElevenLabs Flash TTS.**
 
 The direct-Apertus audio experiment has been removed from the app. ElevenLabs
